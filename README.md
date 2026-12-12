@@ -1,3 +1,5 @@
+> Imported copy of [gitkraken/gk-cli](https://github.com/gitkraken/gk-cli) by gitkraken, kept for reference.
+
 # 🚀 GitKraken CLI
 
 `gk` is GitKraken on the command line. The core functionality is focused on "Work Items" which can be thought of as the feature or issue you are trying to tackle. This allows you to work with multiple repos at once and get the same UX as if you were in a monorepo. We also provide robust AI-powered commit messages and Pull Request generation. It also provides an MCP server that streamlines working with git and your Issue and git hosting providers.
